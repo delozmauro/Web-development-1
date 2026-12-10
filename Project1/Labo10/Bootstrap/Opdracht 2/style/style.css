@@ -1,0 +1,11 @@
+.row > div {
+    min-height: 120px;
+    margin-bottom: 12px;
+    background: #dcdee4;
+    background-clip: content-box;
+}
+
+.row > div:nth-child(even) {
+    background-color: #abb0b8;
+    background-clip: content-box;
+}

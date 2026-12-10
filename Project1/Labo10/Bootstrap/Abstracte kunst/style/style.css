@@ -1,0 +1,55 @@
+.schilderij {
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+
+.boven > div {
+    height: 225px;
+    border-bottom: 10px solid #000;
+}
+
+.onder > div {
+    height: 90px;
+}
+
+
+.links {
+    border-right: 9px solid #000;
+}
+
+.rood {
+    background: #c63d2c;
+}
+
+
+.links .balk {
+    margin-top: 93px;
+    height: 17px;
+    background: #000;
+}
+
+
+.blauw {
+    background: #305f9c;
+    border-right: 9px solid #000;
+}
+
+.wit {
+    background: #fff;
+}
+
+.geel-kolom {
+    border-left: 7px solid #000;
+}
+
+.geel-kolom .balk {
+    margin-top: 35px;
+    height: 15px;
+    background: #000;
+}
+
+.geel-kolom .geel {
+    height: 40px;
+    background: #eedd88;
+}

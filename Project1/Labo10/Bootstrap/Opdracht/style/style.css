@@ -1,0 +1,14 @@
+.row {
+    margin-bottom: 10px;
+}
+
+.row > div {
+    min-height: 70px;
+    background: #dee0e4;
+    background-clip: content-box;
+}
+
+.row > div:nth-child(2) {
+    background-color: #abb0b8;
+    background-clip: content-box;
+}
